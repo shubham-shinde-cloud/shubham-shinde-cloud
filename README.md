@@ -31,11 +31,12 @@
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 
-| Project | Highlights | Status |
+| Project | Highlights | CI Status |
 |---|---|---|
-| 🖥️ **[Linux-Network-Infrastructure-monitor](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor)** | Lightweight CentOS Stream 9 Bash monitor checking CPU, RAM, disk, NICs/IPs, ping/DNS, TCP ports, `systemd` services & `firewalld`, with an automated HTML health report and 18 automated tests. | [![CI](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor/actions/workflows/ci.yml) |
+| 🤖 **[Cloud-Linux-Auto-Triage-Engine](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine)** | Automated Linux & Cloud incident correlation engine (`ICMP OK + DNS FAIL` isolation, disk/service triage, `DRY_RUN` safe remediation, JSON + HTML RCA reports, 20 tests). | [![CI](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine/actions/workflows/ci.yml) |
+| 🖥️ **[Linux-Network-Infrastructure-monitor](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor)** | Lightweight CentOS Stream 9 Bash monitor checking CPU, RAM, disk, NICs/IPs, ping/DNS, TCP ports, `systemd` services & `firewalld`, with an automated HTML health report (18 tests). | [![CI](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor/actions/workflows/ci.yml) |
 
 ---
 
