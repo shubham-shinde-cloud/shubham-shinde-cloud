@@ -17,6 +17,7 @@
 - 🐧 Hands-on practice with **CentOS Stream 9**, **Bash automation**, **service troubleshooting**, and **firewalld**
 - ☁️ Learning **AWS** core services (`EC2`, `VPC`, `S3`, `IAM`, `RDS`, `CloudWatch`) and **Git/GitHub Actions**
 - 📫 **Email:** [shubham.shindecloud@gmail.com](mailto:shubham.shindecloud@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/shubham-shinde-735a97425](https://www.linkedin.com/in/shubham-shinde-735a97425)
 
 ---
 
@@ -46,5 +47,10 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham-shinde-cloud&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham-shinde-cloud&layout=compact&theme=tokyonight&hide_border=true)
+
+<br/><br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-shinde-735a97425)
+[![Email](https://img.shields.io/badge/Email-shubham.shindecloud%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubham.shindecloud@gmail.com)
 
 </div>
