@@ -166,10 +166,6 @@
 
 <img src="https://streak-stats.demolab.com?user=shubham-shinde-cloud&background=05070D&border=4361EE&stroke=9D4EDD&ring=00F5FF&fire=39FF14&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=00F5FF&sideLabels=9D4EDD&dates=8B949E&border_radius=10" alt="GitHub Contribution Streak for shubham-shinde-cloud" width="68%" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shubham-shinde-cloud&bg_color=05070D&color=00F5FF&line=39FF14&point=9D4EDD&area=true&area_color=4361EE&hide_border=false&border_color=4361EE" alt="GitHub Contribution Activity Graph for shubham-shinde-cloud" width="100%" />
-
 </div>
 
 <details>
