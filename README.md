@@ -66,8 +66,8 @@
   <tr>
     <td><strong>☁️ CLOUD INFRASTRUCTURE</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/AWS_(EC2_%C2%B7_VPC_%C2%B7_ELB_%C2%B7_S3)-05070D?style=for-the-badge&logo=amazonaws&logoColor=00F5FF" alt="AWS EC2 VPC ELB S3" />
-      <img src="https://img.shields.io/badge/AWS_(IAM_%C2%B7_EBS_%C2%B7_RDS_%C2%B7_CloudWatch)-05070D?style=for-the-badge&logo=amazonaws&logoColor=39FF14" alt="AWS IAM EBS RDS CloudWatch" />
+      <img src="https://img.shields.io/badge/AWS_(EC2_%C2%B7_VPC_%C2%B7_ALB_%C2%B7_ASG)-05070D?style=for-the-badge&logo=amazonaws&logoColor=00F5FF" alt="AWS EC2 VPC ALB Auto Scaling" />
+      <img src="https://img.shields.io/badge/AWS_(RDS_%C2%B7_EFS_%C2%B7_S3_%C2%B7_CloudWatch)-05070D?style=for-the-badge&logo=amazonaws&logoColor=39FF14" alt="AWS RDS EFS S3 CloudWatch" />
       <img src="https://img.shields.io/badge/Oracle_Cloud_(OCI_Foundations)-05070D?style=for-the-badge&logo=oracle&logoColor=9D4EDD" alt="Oracle Cloud Infrastructure Foundations" />
     </td>
   </tr>
@@ -86,7 +86,7 @@
     <td><strong>🛡️ SYSTEM ADMINISTRATION</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Shell_Scripting-05070D?style=for-the-badge&logo=gnubash&logoColor=39FF14" alt="Shell Scripting" />
-      <img src="https://img.shields.io/badge/Apache_HTTP_Server-05070D?style=for-the-badge&logo=apache&logoColor=9D4EDD" alt="Apache HTTP Server" />
+      <img src="https://img.shields.io/badge/Apache_HTTP_%26_Tomcat-05070D?style=for-the-badge&logo=apache&logoColor=9D4EDD" alt="Apache HTTP Server and Tomcat" />
       <img src="https://img.shields.io/badge/MariaDB-05070D?style=for-the-badge&logo=mariadb&logoColor=00F5FF" alt="MariaDB" />
       <img src="https://img.shields.io/badge/Monitoring_%26_RCA-05070D?style=for-the-badge&logo=prometheus&logoColor=39FF14" alt="Monitoring and Root-Cause Analysis" />
       <img src="https://img.shields.io/badge/Troubleshooting_(ip_%C2%B7_ss_%C2%B7_nc)-05070D?style=for-the-badge&logo=linux&logoColor=00F5FF" alt="Network and Server Troubleshooting" />
@@ -106,7 +106,7 @@
 <br/>
 <img src="assets/divider-cyber.svg" alt="" width="100%" />
 
-### `04 // FEATURED PROJECTS & LAB BLUEPRINTS`
+### `04 // FEATURED PROJECTS & INFRASTRUCTURE LABS`
 
 <table>
   <tr>
@@ -123,13 +123,13 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/shubham-shinde-cloud?tab=repositories">
-        <img src="assets/project-aws-lab.svg" alt="AWS Three-Tier Cloud Architecture Lab Blueprint placeholder card" width="100%" />
+      <a href="https://github.com/shubham-shinde-cloud/aws-student-app-tomcat-rds">
+        <img src="assets/project-aws-tomcat-rds.svg" alt="aws-student-app-tomcat-rds project card" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/shubham-shinde-cloud?tab=repositories">
-        <img src="assets/project-security-lab.svg" alt="Linux Server Security and Network Lab Blueprint placeholder card" width="100%" />
+      <a href="https://github.com/shubham-shinde-cloud/aws-ha-alb-autoscaling-vpc">
+        <img src="assets/project-aws-ha-vpc.svg" alt="aws-ha-alb-autoscaling-vpc project card" width="100%" />
       </a>
     </td>
   </tr>
@@ -137,12 +137,12 @@
 
 <br/>
 
-| Repository / Blueprint | Stack | Status | Verification |
+| Repository | Stack | Scope | Verification |
 |---|---|---|---|
-| **[Cloud-Linux-Auto-Triage-Engine](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine)** | `Bash 5+` · `CentOS 9` · `AWS EC2 IMDSv2` | `ACTIVE REPO` | [![CI](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine/actions/workflows/ci.yml) |
-| **[Linux-Network-Infrastructure-monitor](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor)** | `Bash 5+` · `systemd` · `firewalld` · `ss/ip/dig` | `ACTIVE REPO` | [![CI](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor/actions/workflows/ci.yml) |
-| **AWS Three-Tier Cloud Architecture** | `AWS VPC` · `EC2` · `ELB` · `EBS` · `CloudWatch` | `LAB PLACEHOLDER` | Local lab completed · Repo publication pending |
-| **Linux Server Security & Network Lab** | `CentOS 9` · `firewalld` · `SSH Keys` · `ACLs` | `LAB PLACEHOLDER` | Local lab completed · Repo publication pending |
+| **[Cloud-Linux-Auto-Triage-Engine](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine)** | `Bash 5+` · `CentOS 9` · `AWS EC2 IMDSv2` | Deterministic L2/L3 vs DNS triage & JSON/HTML RCA | [![CI](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-shinde-cloud/Cloud-Linux-Auto-Triage-Engine/actions/workflows/ci.yml) |
+| **[Linux-Network-Infrastructure-monitor](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor)** | `Bash 5+` · `systemd` · `firewalld` · `ss/ip/dig` | Host health, socket & firewalld monitor with HTML UI | [![CI](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-shinde-cloud/Linux-Network-Infrastructure-monitor/actions/workflows/ci.yml) |
+| **[aws-student-app-tomcat-rds](https://github.com/shubham-shinde-cloud/aws-student-app-tomcat-rds)** | `AWS EC2` · `Tomcat 9` · `RDS MariaDB` · `JNDI` | Hosted Java CRUD app connected to private RDS (`:3306`) | `11` AWS Console & Live App Screenshots |
+| **[aws-ha-alb-autoscaling-vpc](https://github.com/shubham-shinde-cloud/aws-ha-alb-autoscaling-vpc)** | `Custom VPC` · `ALB` · `ASG` · `EFS NFSv4` | Subnet isolation, 3-AZ CPU scale-out & `/etc/fstab` EFS | `18` Sequenced AWS & Linux Screenshots |
 
 <br/>
 <img src="assets/divider-cyber.svg" alt="" width="100%" />
