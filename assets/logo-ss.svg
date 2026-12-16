@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Shubham Shinde Personal Tech Logo</title>
+  <desc id="logoDesc">Futuristic geometric SS monogram inside a cybersecurity hex-shield with cloud infrastructure contour, terminal prompt, and glowing network nodes.</desc>
+  <defs>
+    <linearGradient id="ssHexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#4361EE"/>
+      <stop offset="100%" stop-color="#9D4EDD"/>
+    </linearGradient>
+    <linearGradient id="ssLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#4361EE"/>
+    </linearGradient>
+    <linearGradient id="ssRightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#39FF14"/>
+      <stop offset="55%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#9D4EDD"/>
+    </linearGradient>
+    <radialGradient id="ssCoreBg" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#101A36"/>
+      <stop offset="70%" stop-color="#070B16"/>
+      <stop offset="100%" stop-color="#05070D"/>
+    </radialGradient>
+    <filter id="ssGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Outer Shield -->
+  <polygon points="120,10 214,65 214,175 120,230 26,175 26,65" fill="url(#ssCoreBg)" stroke="url(#ssHexGrad)" stroke-width="3.5"/>
+
+  <!-- Inner Cyber Frame -->
+  <polygon points="120,24 202,72 202,168 120,216 38,168 38,72" fill="none" stroke="#4361EE" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="14 6"/>
+
+  <!-- Geometric Cloud Contour (Infrastructure Backdrop) -->
+  <path d="M 68 158 L 172 158 C 186 158 194 147 192 134 C 190 123 181 116 170 116 C 168 95 151 80 129 80 C 113 80 99 88 92 101 C 87 99 81 98 75 100 C 60 104 51 118 52 134 C 53 148 60 158 68 158 Z"
+        fill="#4361EE" fill-opacity="0.08" stroke="#00F5FF" stroke-opacity="0.28" stroke-width="1.75"/>
+
+  <!-- Network Circuit Traces -->
+  <g stroke="#00F5FF" stroke-opacity="0.35" stroke-width="1.4" fill="none">
+    <line x1="120" y1="24" x2="120" y2="54"/>
+    <line x1="202" y1="72" x2="176" y2="87"/>
+    <line x1="38" y1="168" x2="64" y2="153"/>
+    <line x1="120" y1="186" x2="120" y2="216"/>
+  </g>
+
+  <!-- Terminal Prompt Glyph (Top Left Inside Shield) -->
+  <g transform="translate(88, 44)">
+    <rect x="0" y="0" width="64" height="18" rx="4" fill="#05070D" stroke="#39FF14" stroke-opacity="0.65" stroke-width="1.2"/>
+    <path d="M 10 6 L 15 9 L 10 12" fill="none" stroke="#39FF14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="18" y1="12" x2="25" y2="12" stroke="#00F5FF" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="31" y="12.5" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="8.5" font-weight="700" fill="#E6EDF3" letter-spacing="1.2">SYS</text>
+  </g>
+
+  <!-- Geometric Interlocked Monogram: SS -->
+  <g filter="url(#ssGlow)">
+    <!-- Left S (Electric Cyan) -->
+    <path d="M 111 82 L 73 82 L 61 94 L 61 116 L 73 128 L 99 128 L 99 144 L 63 144 L 63 158 L 101 158 L 113 146 L 113 122 L 101 112 L 75 112 L 75 96 L 111 96 Z"
+          fill="url(#ssLeftGrad)"/>
+    <!-- Right S (Neon Green -> Cyan -> Purple) -->
+    <path d="M 177 82 L 139 82 L 127 94 L 127 116 L 139 128 L 165 128 L 165 144 L 129 144 L 129 158 L 167 158 L 179 146 L 179 122 L 167 112 L 141 112 L 141 96 L 177 96 Z"
+          fill="url(#ssRightGrad)"/>
+    <!-- Circuit Bridge Node Connecting S & S -->
+    <line x1="113" y1="120" x2="127" y2="120" stroke="#39FF14" stroke-width="2.5"/>
+    <circle cx="120" cy="120" r="3.5" fill="#05070D" stroke="#39FF14" stroke-width="2"/>
+  </g>
+
+  <!-- Bottom Identity Micro-Tag -->
+  <g transform="translate(75, 174)">
+    <rect x="0" y="0" width="90" height="17" rx="3" fill="#05070D" stroke="#9D4EDD" stroke-opacity="0.7" stroke-width="1.1"/>
+    <text x="45" y="11.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="8.5" font-weight="700" fill="#00F5FF" letter-spacing="1.6">LIN // NET // CLD</text>
+  </g>
+
+  <!-- Hex Vertex Network Nodes -->
+  <circle cx="120" cy="10" r="4.5" fill="#00F5FF" filter="url(#ssGlow)"/>
+  <circle cx="214" cy="65" r="4" fill="#9D4EDD"/>
+  <circle cx="214" cy="175" r="4" fill="#4361EE"/>
+  <circle cx="120" cy="230" r="4.5" fill="#39FF14" filter="url(#ssGlow)">
+    <animate attributeName="r" values="4;5.5;4" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="26" cy="175" r="4" fill="#9D4EDD"/>
+  <circle cx="26" cy="65" r="4" fill="#00F5FF"/>
+</svg>

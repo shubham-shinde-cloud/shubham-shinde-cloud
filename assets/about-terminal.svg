@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="aboutTitle aboutDesc">
+  <title id="aboutTitle">About Shubham Shinde — Terminal Identity Card</title>
+  <desc id="aboutDesc">Terminal-style card summarizing Shubham Shinde's Linux, networking, cloud, automation, and cybersecurity engineering profile and verified credentials.</desc>
+  <defs>
+    <linearGradient id="abtBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070D"/>
+      <stop offset="100%" stop-color="#090F20"/>
+    </linearGradient>
+    <linearGradient id="abtBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39FF14"/>
+      <stop offset="45%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#9D4EDD"/>
+    </linearGradient>
+    <pattern id="abtGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#4361EE" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect width="1200" height="360" rx="14" fill="url(#abtBg)"/>
+  <rect width="1200" height="360" rx="14" fill="url(#abtGrid)"/>
+  <rect x="4" y="4" width="1192" height="352" rx="12" fill="none" stroke="url(#abtBorder)" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <!-- Terminal Header Bar -->
+  <path d="M 4 16 Q 4 4 16 4 L 1184 4 Q 1196 4 1196 16 L 1196 42 L 4 42 Z" fill="#0B1224"/>
+  <line x1="4" y1="42" x2="1196" y2="42" stroke="#4361EE" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="26" cy="23" r="5" fill="#FF5F56"/>
+  <circle cx="44" cy="23" r="5" fill="#FFBD2E"/>
+  <circle cx="62" cy="23" r="5" fill="#39FF14"/>
+  <text x="90" y="27" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="600" fill="#8B949E">
+    root@shubham: /etc/profile.d/identity.conf
+  </text>
+  <text x="1172" y="27" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" font-weight="700" fill="#00F5FF">
+    ACCESS: VERIFIED // READ-ONLY
+  </text>
+
+  <!-- Left Narrative Terminal Output -->
+  <g transform="translate(34, 74)" font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+    <text x="0" y="0" font-size="13.5">
+      <tspan fill="#39FF14" font-weight="700">root@shubham</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#00F5FF">~</tspan><tspan fill="#E6EDF3">$ cat /etc/profile.d/identity.conf</tspan>
+    </text>
+
+    <!-- Line 1: Linux -->
+    <g transform="translate(0, 32)">
+      <rect x="0" y="-14" width="136" height="22" rx="4" fill="#0D1D17" stroke="#39FF14" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="68" y="1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#39FF14">LINUX_SYSTEMS</text>
+      <text x="150" y="1" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#E6EDF3">
+        CentOS Stream 9 &amp; RHEL administration (systemd, journalctl, ACLs, cron).
+      </text>
+    </g>
+
+    <!-- Line 2: Networking -->
+    <g transform="translate(0, 74)">
+      <rect x="0" y="-14" width="136" height="22" rx="4" fill="#0A192B" stroke="#00F5FF" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="68" y="1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#00F5FF">NETWORKING</text>
+      <text x="150" y="1" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#E6EDF3">
+        TCP/IP, DNS, DHCP, VPN/VLAN &amp; structured L1/NOC root-cause analysis.
+      </text>
+    </g>
+
+    <!-- Line 3: Cloud -->
+    <g transform="translate(0, 116)">
+      <rect x="0" y="-14" width="136" height="22" rx="4" fill="#101533" stroke="#4361EE" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="68" y="1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8EA6FF">CLOUD_INFRA</text>
+      <text x="150" y="1" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#E6EDF3">
+        AWS core services (EC2, VPC, ELB, S3, IAM, CloudWatch) &amp; OCI Foundations.
+      </text>
+    </g>
+
+    <!-- Line 4: Automation -->
+    <g transform="translate(0, 158)">
+      <rect x="0" y="-14" width="136" height="22" rx="4" fill="#171029" stroke="#9D4EDD" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="68" y="1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#D59BFF">AUTOMATION</text>
+      <text x="150" y="1" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#E6EDF3">
+        Infrastructure automation with Bash, cron, Python basics &amp; GitHub Actions CI.
+      </text>
+    </g>
+
+    <!-- Line 5: Security -->
+    <g transform="translate(0, 200)">
+      <rect x="0" y="-14" width="136" height="22" rx="4" fill="#0D1D17" stroke="#39FF14" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="68" y="1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#39FF14">SYS_SECURITY</text>
+      <text x="150" y="1" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#E6EDF3">
+        System hardening via firewalld, SSH key auth, sudo &amp; least-privilege rules.
+      </text>
+    </g>
+
+    <!-- Mindset Summary Line -->
+    <text x="0" y="248" font-size="11.5" fill="#8B949E">
+      <tspan fill="#00F5FF">//</tspan> Reliability starts with clean diagnostics, disciplined automation &amp; defense-in-depth.
+    </text>
+  </g>
+
+  <!-- Right Verified Node Specs Panel -->
+  <g transform="translate(822, 64)">
+    <rect x="0" y="0" width="348" height="268" rx="10" fill="#060A16" stroke="#9D4EDD" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="0" y="0" width="348" height="32" rx="10" fill="#10152B"/>
+    <line x1="0" y1="32" x2="348" y2="32" stroke="#9D4EDD" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="16" y="21" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11.5" font-weight="700" fill="#00F5FF" letter-spacing="1.2">
+      SYS_SPEC // PROFILE_MANIFEST
+    </text>
+
+    <g transform="translate(18, 56)" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11.5">
+      <text x="0" y="0"><tspan fill="#8B949E">OPERATOR :</tspan> <tspan fill="#E6EDF3" font-weight="700">Shubham Shinde</tspan></text>
+      <text x="0" y="24"><tspan fill="#8B949E">LOCATION :</tspan> <tspan fill="#E6EDF3">Pune, India</tspan></text>
+      <text x="0" y="48"><tspan fill="#8B949E">DEGREE   :</tspan> <tspan fill="#E6EDF3">BCA Graduate (CGPA 8.31)</tspan></text>
+      <text x="0" y="72"><tspan fill="#8B949E">TRACK    :</tspan> <tspan fill="#39FF14">Linux · Network (L1) · Cloud</tspan></text>
+
+      <line x1="0" y1="92" x2="312" y2="92" stroke="#4361EE" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="0" y="114" fill="#9D4EDD" font-weight="700" letter-spacing="1">VERIFIED CERTIFICATIONS</text>
+
+      <text x="0" y="138" fill="#00F5FF">▸ <tspan fill="#E6EDF3">Oracle Cloud Foundations (OCI)</tspan></text>
+      <text x="0" y="160" fill="#39FF14">▸ <tspan fill="#E6EDF3">Linux Foundation (LFS101)</tspan></text>
+      <text x="0" y="182" fill="#9D4EDD">▸ <tspan fill="#E6EDF3">Cisco Networking Basics</tspan></text>
+    </g>
+  </g>
+</svg>

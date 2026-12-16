@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Cyber HUD section divider">
+  <defs>
+    <linearGradient id="divLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05070D" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#4361EE" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#00F5FF" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#9D4EDD" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#05070D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="divGlow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="28" fill="none"/>
+  <line x1="20" y1="14" x2="555" y2="14" stroke="url(#divLineGrad)" stroke-width="1.5"/>
+  <line x1="645" y1="14" x2="1180" y2="14" stroke="url(#divLineGrad)" stroke-width="1.5"/>
+  <!-- Circuit Nodes -->
+  <circle cx="240" cy="14" r="2.5" fill="#4361EE"/>
+  <circle cx="960" cy="14" r="2.5" fill="#9D4EDD"/>
+  <!-- Center HUD Diamond -->
+  <polygon points="600,4 612,14 600,24 588,14" fill="#05070D" stroke="#00F5FF" stroke-width="1.5" filter="url(#divGlow)"/>
+  <circle cx="600" cy="14" r="3" fill="#39FF14">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M 565 14 L 580 14 M 620 14 L 635 14" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
